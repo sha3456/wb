@@ -1,0 +1,9 @@
+PORT=5000
+# MONGODB_URI=mongodb+srv://wisam_DB:FGm8WWAtIA8pb0QP@cluster0.9cmm135.mongodb.net/
+MONGODB_URI=mongodb://127.0.0.1:27017/wisam_DB
+JWT_SECRET=wasam_jwt_secret_2025_change_in_prod
+JWT_EXPIRES_IN=7d
+NODE_ENV=development
+FRONTEND_URL=http://localhost:3000
+EMAIL_USERNAME=wisamsystem9@gmail.com
+EMAIL_PASSWORD=occd oxiu qaoa sdvf
